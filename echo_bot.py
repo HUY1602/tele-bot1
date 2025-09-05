@@ -1,12 +1,13 @@
 import logging
 import requests
+import os
 from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
 # Thay bằng API KEY của bạn
 TELEGRAM_TOKEN = "7818661718:AAG_oUIJV4pZD9fHT59k2fddL3i8nlf_K4o"
-OMDB_API_KEY = "a1b20f26"
-
+#OMDB_API_KEY = "a1b20f26"
+OMDB_API_KEY = os.getenv("OMDB_API_KEY")
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
