@@ -20,7 +20,7 @@ async def search_movie(update: Update, context: ContextTypes.DEFAULT_TYPE):
     response = requests.get(url).json()
     
     if response.get("Response") == "True":
-        title = response.get("Title")
+        title = response.get("🤖📽️Title")
         year = response.get("Year")
         plot = response.get("Plot")
         poster = response.get("Poster")
